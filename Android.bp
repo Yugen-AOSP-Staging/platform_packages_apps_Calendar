@@ -1,3 +1,16 @@
+android_library {
+    name: "calendar-datetimepicker",
+    srcs: ["datetimepicker/src/**/*.java", "datetimepicker/src/**/*.logtags"],
+    resource_dirs: ["datetimepicker/res"],
+    sdk_version: "current",
+    static_libs: [
+        "androidx.annotation_annotation",
+        "androidx.core_core",
+        "androidx.legacy_legacy-support-core-utils",
+        "androidx.legacy_legacy-support-core-ui",
+    ],
+}
+
 // Copyright (C) 2025-2026 YugenProject
 //
 // Licensed under the Apache License, Version 2.0 (the "License");
@@ -21,7 +34,7 @@ android_app {
         "android-common",
         "libchips",
         "colorpicker",
-        "android-opt-datetimepicker",
+        "calendar-datetimepicker",
         "android-opt-timezonepicker",
         "androidx.legacy_legacy-support-v4",
         "calendar-common",
