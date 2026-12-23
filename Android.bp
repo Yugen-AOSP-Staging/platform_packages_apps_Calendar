@@ -1,5 +1,6 @@
 android_library {
     name: "calendar-datetimepicker",
+    manifest: "datetimepicker/AndroidManifest.xml",
     srcs: ["datetimepicker/src/**/*.java", "datetimepicker/src/**/*.logtags"],
     resource_dirs: ["datetimepicker/res"],
     sdk_version: "current",
