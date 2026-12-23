@@ -1091,7 +1091,13 @@ public class EditEventView implements View.OnClickListener, DialogInterface.OnCa
         }
 
         if (mEventRecurrence.startDate == null) {
-            mEventRecurrence.startDate = mStartTime;
+            com.android.calendarcommon2.Time startDate =
+                    new com.android.calendarcommon2.Time(mStartTime.timezone);
+            startDate.set(mStartTime.toMillis(true));
+            if (mStartTime.allDay) {
+                startDate.setTimezone(com.android.calendarcommon2.Time.TIMEZONE_UTC);
+            }
+            mEventRecurrence.startDate = startDate;
         }
 
         // If the user is allowed to change the attendees set up the view and

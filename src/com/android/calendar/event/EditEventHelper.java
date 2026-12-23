@@ -728,9 +728,12 @@ public class EditEventHelper {
              */
             RecurrenceSet recurSet = new RecurrenceSet(originalModel.mRrule, null, null, null);
             RecurrenceProcessor recurProc = new RecurrenceProcessor();
+            com.android.calendarcommon2.Time expandStart =
+                    new com.android.calendarcommon2.Time(originalModel.mTimezone);
+            expandStart.set(startTimeMillis);
             long[] recurrences;
             try {
-                recurrences = recurProc.expand(dtstart, recurSet, startTimeMillis, endTimeMillis);
+                recurrences = recurProc.expand(expandStart, recurSet, startTimeMillis, endTimeMillis);
             } catch (DateException de) {
                 throw new RuntimeException(de);
             }
