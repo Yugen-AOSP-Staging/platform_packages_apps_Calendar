@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-package com.android.calendar;
+package com.yugen.calendar;
 
-import com.android.calendar.event.EditEventHelper.AttendeeItem;
+import com.yugen.calendar.event.EditEventHelper.AttendeeItem;
 
 import android.content.Context;
 import android.graphics.drawable.Drawable;

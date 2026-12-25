@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar.recurrencepicker;
+package com.yugen.calendar.recurrencepicker;
 
 import android.app.Activity;
 import android.app.DialogFragment;
@@ -54,8 +54,8 @@ import android.widget.TextView;
 import android.widget.Toast;
 import android.widget.ToggleButton;
 
-import com.android.calendar.R;
-import com.android.calendar.Utils;
+import com.yugen.calendar.R;
+import com.yugen.calendar.Utils;
 import com.android.calendarcommon2.EventRecurrence;
 import com.android.datetimepicker.date.DatePickerDialog;
 

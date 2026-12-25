@@ -14,7 +14,7 @@
  * limitations under the License
  */
 
-package com.android.calendar.alerts;
+package com.yugen.calendar.alerts;
 
 import android.content.BroadcastReceiver;
 import android.content.ContentResolver;
@@ -32,9 +32,9 @@ import android.provider.CalendarContract.Events;
 import android.util.Log;
 import android.util.Pair;
 
-import com.android.calendar.CloudNotificationBackplane;
-import com.android.calendar.ExtensionsFactory;
-import com.android.calendar.R;
+import com.yugen.calendar.CloudNotificationBackplane;
+import com.yugen.calendar.ExtensionsFactory;
+import com.yugen.calendar.R;
 
 import java.io.IOException;
 import java.util.HashMap;

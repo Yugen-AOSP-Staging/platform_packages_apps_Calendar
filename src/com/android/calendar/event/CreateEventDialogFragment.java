@@ -13,7 +13,7 @@
      limitations under the License.
 */
 
-package com.android.calendar.event;
+package com.yugen.calendar.event;
 
 import android.app.Activity;
 import android.app.AlertDialog;
@@ -39,13 +39,13 @@ import android.widget.EditText;
 import android.widget.TextView;
 import android.widget.Toast;
 
-import com.android.calendar.AsyncQueryService;
-import com.android.calendar.CalendarController;
-import com.android.calendar.CalendarController.EventType;
-import com.android.calendar.CalendarEventModel;
-import com.android.calendar.GeneralPreferences;
-import com.android.calendar.R;
-import com.android.calendar.Utils;
+import com.yugen.calendar.AsyncQueryService;
+import com.yugen.calendar.CalendarController;
+import com.yugen.calendar.CalendarController.EventType;
+import com.yugen.calendar.CalendarEventModel;
+import com.yugen.calendar.GeneralPreferences;
+import com.yugen.calendar.R;
+import com.yugen.calendar.Utils;
 
 
 /**

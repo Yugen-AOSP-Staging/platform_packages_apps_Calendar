@@ -14,16 +14,16 @@
  * limitations under the License.
  */
 
-package com.android.calendar.agenda;
+package com.yugen.calendar.agenda;
 
-import com.android.calendar.CalendarController;
-import com.android.calendar.CalendarController.EventType;
-import com.android.calendar.DeleteEventHelper;
-import com.android.calendar.R;
-import com.android.calendar.Utils;
-import com.android.calendar.agenda.AgendaAdapter.ViewHolder;
-import com.android.calendar.agenda.AgendaWindowAdapter.DayAdapterInfo;
-import com.android.calendar.agenda.AgendaWindowAdapter.AgendaItem;
+import com.yugen.calendar.CalendarController;
+import com.yugen.calendar.CalendarController.EventType;
+import com.yugen.calendar.DeleteEventHelper;
+import com.yugen.calendar.R;
+import com.yugen.calendar.Utils;
+import com.yugen.calendar.agenda.AgendaAdapter.ViewHolder;
+import com.yugen.calendar.agenda.AgendaWindowAdapter.DayAdapterInfo;
+import com.yugen.calendar.agenda.AgendaWindowAdapter.AgendaItem;
 
 import android.content.Context;
 import android.graphics.Rect;

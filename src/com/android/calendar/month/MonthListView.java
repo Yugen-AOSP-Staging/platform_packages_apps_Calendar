@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar.month;
+package com.yugen.calendar.month;
 
 import android.content.Context;
 import android.graphics.Rect;
@@ -26,7 +26,7 @@ import android.view.VelocityTracker;
 import android.view.View;
 import android.widget.ListView;
 
-import com.android.calendar.Utils;
+import com.yugen.calendar.Utils;
 
 public class MonthListView extends ListView {
 

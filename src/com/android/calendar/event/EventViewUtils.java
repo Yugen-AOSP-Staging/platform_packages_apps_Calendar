@@ -13,10 +13,10 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.android.calendar.event;
+package com.yugen.calendar.event;
 
-import com.android.calendar.CalendarEventModel.ReminderEntry;
-import com.android.calendar.R;
+import com.yugen.calendar.CalendarEventModel.ReminderEntry;
+import com.yugen.calendar.R;
 
 import android.app.Activity;
 import android.content.Context;

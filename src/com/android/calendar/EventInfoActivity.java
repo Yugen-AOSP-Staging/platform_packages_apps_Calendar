@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.android.calendar;
+package com.yugen.calendar;
 
 import static android.provider.CalendarContract.EXTRA_EVENT_BEGIN_TIME;
 import static android.provider.CalendarContract.EXTRA_EVENT_END_TIME;
@@ -34,7 +34,7 @@ import android.provider.CalendarContract.Attendees;
 import android.util.Log;
 import android.widget.Toast;
 
-import com.android.calendar.CalendarEventModel.ReminderEntry;
+import com.yugen.calendar.CalendarEventModel.ReminderEntry;
 
 import java.util.ArrayList;
 import java.util.List;

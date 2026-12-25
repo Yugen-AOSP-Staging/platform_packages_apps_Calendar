@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar.alerts;
+package com.yugen.calendar.alerts;
 
 import android.annotation.SuppressLint;
 import android.app.Activity;
@@ -37,11 +37,11 @@ import android.widget.AdapterView.OnItemClickListener;
 import android.widget.Button;
 import android.widget.ListView;
 
-import com.android.calendar.AsyncQueryService;
-import com.android.calendar.EventInfoActivity;
-import com.android.calendar.R;
-import com.android.calendar.Utils;
-import com.android.calendar.alerts.GlobalDismissManager.AlarmId;
+import com.yugen.calendar.AsyncQueryService;
+import com.yugen.calendar.EventInfoActivity;
+import com.yugen.calendar.R;
+import com.yugen.calendar.Utils;
+import com.yugen.calendar.alerts.GlobalDismissManager.AlarmId;
 
 import java.util.LinkedList;
 import java.util.List;

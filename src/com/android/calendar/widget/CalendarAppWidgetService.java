@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar.widget;
+package com.yugen.calendar.widget;
 
 import android.app.AlarmManager;
 import android.app.PendingIntent;
@@ -39,11 +39,11 @@ import android.view.View;
 import android.widget.RemoteViews;
 import android.widget.RemoteViewsService;
 
-import com.android.calendar.R;
-import com.android.calendar.Utils;
-import com.android.calendar.widget.CalendarAppWidgetModel.DayInfo;
-import com.android.calendar.widget.CalendarAppWidgetModel.EventInfo;
-import com.android.calendar.widget.CalendarAppWidgetModel.RowInfo;
+import com.yugen.calendar.R;
+import com.yugen.calendar.Utils;
+import com.yugen.calendar.widget.CalendarAppWidgetModel.DayInfo;
+import com.yugen.calendar.widget.CalendarAppWidgetModel.EventInfo;
+import com.yugen.calendar.widget.CalendarAppWidgetModel.RowInfo;
 
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;

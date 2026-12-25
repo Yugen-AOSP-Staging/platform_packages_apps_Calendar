@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-package com.android.calendar.event;
+package com.yugen.calendar.event;
 
-import com.android.calendar.CalendarEventModel.Attendee;
-import com.android.calendar.ContactsAsyncHelper;
-import com.android.calendar.R;
-import com.android.calendar.Utils;
-import com.android.calendar.event.EditEventHelper.AttendeeItem;
+import com.yugen.calendar.CalendarEventModel.Attendee;
+import com.yugen.calendar.ContactsAsyncHelper;
+import com.yugen.calendar.R;
+import com.yugen.calendar.Utils;
+import com.yugen.calendar.event.EditEventHelper.AttendeeItem;
 import com.android.common.Rfc822Validator;
 
 import android.content.AsyncQueryHandler;

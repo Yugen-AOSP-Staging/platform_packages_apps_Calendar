@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar.selectcalendars;
+package com.yugen.calendar.selectcalendars;
 
 import android.accounts.AccountManager;
 import android.accounts.AuthenticatorDescription;
@@ -41,10 +41,10 @@ import android.widget.CheckBox;
 import android.widget.CursorTreeAdapter;
 import android.widget.TextView;
 
-import com.android.calendar.CalendarColorPickerDialog;
-import com.android.calendar.R;
-import com.android.calendar.Utils;
-import com.android.calendar.selectcalendars.CalendarColorCache.OnCalendarColorsLoadedListener;
+import com.yugen.calendar.CalendarColorPickerDialog;
+import com.yugen.calendar.R;
+import com.yugen.calendar.Utils;
+import com.yugen.calendar.selectcalendars.CalendarColorCache.OnCalendarColorsLoadedListener;
 
 import java.util.HashMap;
 import java.util.Iterator;

@@ -18,8 +18,8 @@
 */
 -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-        package="com.android.calendar"
-        android:sharedUserLabel="@string/app_label">
+        package="com.yugen.calendar"
+>
 
     <!--
        NOTE: and original-package cannot be used, since the Eclair
@@ -42,16 +42,44 @@
 
 
     <application android:name="CalendarApplication"
-            android:label="@string/app_label" 
+            android:label="@string/yugen_calendar_app_name"
             android:icon="@mipmap/ic_launcher"
             android:taskAffinity="android.task.calendar"
             android:hardwareAccelerated="true"
-            android:backupAgent="com.android.calendar.CalendarBackupAgent"
-            android:requiredAccountType="*"
+            android:backupAgent="com.yugen.calendar.CalendarBackupAgent"
             android:usesCleartextTraffic="false" >
 
         <meta-data android:name="com.google.android.backup.api_key"
                 android:value="AEdPqrEAAAAIM256oVOGnuSel5QKDpL8je_T65ZI8rFnDinssA" />
+
+        <activity
+            android:name=".yugen.YugenCalendarActivity"
+            android:theme="@style/YugenCalendarTheme"
+            android:launchMode="singleTop"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.LAUNCHER" />
+                <category android:name="android.intent.category.APP_CALENDAR" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".yugen.YugenEventEditorActivity"
+            android:theme="@style/YugenCalendarTheme"
+            android:windowSoftInputMode="adjustResize"
+            android:exported="false" />
+
+        <activity
+            android:name=".yugen.YugenEventDetailActivity"
+            android:theme="@style/YugenCalendarTheme"
+            android:exported="false" />
+
+        <activity
+            android:name=".yugen.YugenAboutActivity"
+            android:theme="@style/YugenCalendarTheme"
+            android:exported="false" />
 
         <activity
             android:name="AllInOneActivity"
@@ -62,8 +90,6 @@
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.DEFAULT" />
-                <category android:name="android.intent.category.LAUNCHER" />
-                <category android:name="android.intent.category.APP_CALENDAR" />
             </intent-filter>
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
@@ -80,7 +106,7 @@
         </activity-alias>
 
         <activity android:name="EventInfoActivity"
-            android:parentActivityName="com.android.calendar.AllInOneActivity"
+            android:parentActivityName="com.yugen.calendar.AllInOneActivity"
             android:theme="@style/CalendarTheme.WithActionBar">
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
@@ -92,7 +118,7 @@
                 <data android:mimeType="vnd.android.cursor.item/event" />
             </intent-filter>
             <meta-data android:name="android.support.PARENT_ACTIVITY"
-                android:value="com.android.calendar.AllInOneActivity" />
+                android:value="com.yugen.calendar.AllInOneActivity" />
         </activity>
 
         <activity android:name=".event.EditEventActivity"
@@ -146,7 +172,7 @@
         <!-- Declarations for search -->
         <!-- Make all activities a searchable context -->
         <meta-data android:name="android.app.default_searchable"
-            android:value="com.android.calendar.SearchActivity"/>
+            android:value="com.yugen.calendar.SearchActivity"/>
 
         <activity android:name="SearchActivity" android:label="@string/search_title"
             android:launchMode="singleTop" android:theme="@style/CalendarTheme.WithActionBar"
@@ -160,7 +186,7 @@
 
         <provider android:name=".CalendarRecentSuggestionsProvider"
             android:exported="false"
-            android:authorities="com.android.calendar.CalendarRecentSuggestionsProvider" />
+            android:authorities="com.yugen.calendar.CalendarRecentSuggestionsProvider" />
 
         <!-- Declarations for alerts/reminders -->
         <activity android:name=".alerts.AlertActivity" android:launchMode="singleInstance"

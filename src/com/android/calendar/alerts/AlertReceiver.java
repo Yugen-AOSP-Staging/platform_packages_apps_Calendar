@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar.alerts;
+package com.yugen.calendar.alerts;
 
 import android.app.Notification;
 import android.app.PendingIntent;
@@ -43,9 +43,9 @@ import android.util.Log;
 import android.view.View;
 import android.widget.RemoteViews;
 
-import com.android.calendar.R;
-import com.android.calendar.Utils;
-import com.android.calendar.alerts.AlertService.NotificationWrapper;
+import com.yugen.calendar.R;
+import com.yugen.calendar.Utils;
+import com.yugen.calendar.alerts.AlertService.NotificationWrapper;
 
 import java.util.ArrayList;
 import java.util.List;

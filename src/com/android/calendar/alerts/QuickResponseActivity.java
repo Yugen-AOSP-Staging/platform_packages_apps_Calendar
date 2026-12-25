@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar.alerts;
+package com.yugen.calendar.alerts;
 
 import android.app.ListActivity;
 import android.content.ActivityNotFoundException;
@@ -26,8 +26,8 @@ import android.widget.AdapterView.OnItemClickListener;
 import android.widget.ArrayAdapter;
 import android.widget.Toast;
 
-import com.android.calendar.R;
-import com.android.calendar.Utils;
+import com.yugen.calendar.R;
+import com.yugen.calendar.Utils;
 
 import java.util.Arrays;
 

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar.alerts;
+package com.yugen.calendar.alerts;
 
 import android.app.Notification;
 import android.app.NotificationManager;
@@ -42,10 +42,10 @@ import android.text.format.DateUtils;
 import android.text.format.Time;
 import android.util.Log;
 
-import com.android.calendar.GeneralPreferences;
-import com.android.calendar.OtherPreferences;
-import com.android.calendar.R;
-import com.android.calendar.Utils;
+import com.yugen.calendar.GeneralPreferences;
+import com.yugen.calendar.OtherPreferences;
+import com.yugen.calendar.R;
+import com.yugen.calendar.Utils;
 
 import java.util.ArrayList;
 import java.util.HashMap;

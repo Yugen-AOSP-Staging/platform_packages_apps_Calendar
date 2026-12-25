@@ -14,7 +14,7 @@
  * limitations under the License
  */
 
-package com.android.calendar.alerts;
+package com.yugen.calendar.alerts;
 
 import android.app.AlarmManager;
 import android.app.PendingIntent;
@@ -32,9 +32,9 @@ import android.text.format.DateUtils;
 import android.text.format.Time;
 import android.util.Log;
 
-import com.android.calendar.EventInfoActivity;
-import com.android.calendar.R;
-import com.android.calendar.Utils;
+import com.yugen.calendar.EventInfoActivity;
+import com.yugen.calendar.R;
+import com.yugen.calendar.Utils;
 
 import java.util.Locale;
 import java.util.Map;

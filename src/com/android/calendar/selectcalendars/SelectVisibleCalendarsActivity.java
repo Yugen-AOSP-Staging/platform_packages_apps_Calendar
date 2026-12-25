@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar.selectcalendars;
+package com.yugen.calendar.selectcalendars;
 
 import android.app.ActionBar;
 import android.app.FragmentTransaction;
@@ -27,12 +27,12 @@ import android.view.Menu;
 import android.view.MenuItem;
 import android.view.View;
 
-import com.android.calendar.AbstractCalendarActivity;
-import com.android.calendar.CalendarController;
-import com.android.calendar.CalendarController.EventType;
-import com.android.calendar.CalendarController.ViewType;
-import com.android.calendar.R;
-import com.android.calendar.Utils;
+import com.yugen.calendar.AbstractCalendarActivity;
+import com.yugen.calendar.CalendarController;
+import com.yugen.calendar.CalendarController.EventType;
+import com.yugen.calendar.CalendarController.ViewType;
+import com.yugen.calendar.R;
+import com.yugen.calendar.Utils;
 
 public class SelectVisibleCalendarsActivity extends AbstractCalendarActivity {
     private SelectVisibleCalendarsFragment mFragment;

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar.month;
+package com.yugen.calendar.month;
 
 import android.app.Activity;
 import android.app.FragmentManager;
@@ -44,14 +44,14 @@ import android.view.ViewGroup;
 import android.widget.AbsListView;
 import android.widget.AbsListView.OnScrollListener;
 
-import com.android.calendar.CalendarController;
-import com.android.calendar.CalendarController.EventInfo;
-import com.android.calendar.CalendarController.EventType;
-import com.android.calendar.CalendarController.ViewType;
-import com.android.calendar.Event;
-import com.android.calendar.R;
-import com.android.calendar.Utils;
-import com.android.calendar.event.CreateEventDialogFragment;
+import com.yugen.calendar.CalendarController;
+import com.yugen.calendar.CalendarController.EventInfo;
+import com.yugen.calendar.CalendarController.EventType;
+import com.yugen.calendar.CalendarController.ViewType;
+import com.yugen.calendar.Event;
+import com.yugen.calendar.R;
+import com.yugen.calendar.Utils;
+import com.yugen.calendar.event.CreateEventDialogFragment;
 
 import java.util.ArrayList;
 import java.util.Calendar;

@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-package com.android.calendar;
+package com.yugen.calendar;
 
 import static android.provider.CalendarContract.EXTRA_EVENT_ALL_DAY;
 import static android.provider.CalendarContract.EXTRA_EVENT_BEGIN_TIME;
 import static android.provider.CalendarContract.EXTRA_EVENT_END_TIME;
-import static com.android.calendar.CalendarController.EVENT_EDIT_ON_LAUNCH;
+import static com.yugen.calendar.CalendarController.EVENT_EDIT_ON_LAUNCH;
 
 import android.animation.Animator;
 import android.animation.AnimatorListenerAdapter;
@@ -93,16 +93,16 @@ import android.widget.ScrollView;
 import android.widget.TextView;
 import android.widget.Toast;
 
-import com.android.calendar.CalendarController.EventInfo;
-import com.android.calendar.CalendarController.EventType;
-import com.android.calendar.CalendarEventModel.Attendee;
-import com.android.calendar.CalendarEventModel.ReminderEntry;
-import com.android.calendar.alerts.QuickResponseActivity;
-import com.android.calendar.event.AttendeesView;
-import com.android.calendar.event.EditEventActivity;
-import com.android.calendar.event.EditEventHelper;
-import com.android.calendar.event.EventColorPickerDialog;
-import com.android.calendar.event.EventViewUtils;
+import com.yugen.calendar.CalendarController.EventInfo;
+import com.yugen.calendar.CalendarController.EventType;
+import com.yugen.calendar.CalendarEventModel.Attendee;
+import com.yugen.calendar.CalendarEventModel.ReminderEntry;
+import com.yugen.calendar.alerts.QuickResponseActivity;
+import com.yugen.calendar.event.AttendeesView;
+import com.yugen.calendar.event.EditEventActivity;
+import com.yugen.calendar.event.EditEventHelper;
+import com.yugen.calendar.event.EventColorPickerDialog;
+import com.yugen.calendar.event.EventViewUtils;
 import com.android.calendarcommon2.DateException;
 import com.android.calendarcommon2.Duration;
 import com.android.calendarcommon2.EventRecurrence;

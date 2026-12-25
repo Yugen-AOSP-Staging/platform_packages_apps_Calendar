@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar.event;
+package com.yugen.calendar.event;
 
 import java.io.Serializable;
 import java.util.ArrayList;

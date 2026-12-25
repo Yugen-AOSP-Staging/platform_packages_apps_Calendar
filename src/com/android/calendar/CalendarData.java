@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar;
+package com.yugen.calendar;
 
 public final class CalendarData {
     static final String[] s12HoursNoAmPm = { "12", "1", "2", "3", "4",

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar.selectcalendars;
+package com.yugen.calendar.selectcalendars;
 
 import android.app.ActionBar;
 import android.app.ExpandableListActivity;
@@ -28,8 +28,8 @@ import android.view.MenuItem;
 import android.view.View;
 import android.widget.ExpandableListView;
 
-import com.android.calendar.R;
-import com.android.calendar.Utils;
+import com.yugen.calendar.R;
+import com.yugen.calendar.Utils;
 
 public class SelectSyncedCalendarsMultiAccountActivity extends ExpandableListActivity
     implements View.OnClickListener {

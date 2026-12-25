@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-package com.android.calendar.widget;
+package com.yugen.calendar.widget;
 
-import com.android.calendar.R;
-import com.android.calendar.Utils;
+import com.yugen.calendar.R;
+import com.yugen.calendar.Utils;
 
 import android.content.Context;
 import android.database.Cursor;

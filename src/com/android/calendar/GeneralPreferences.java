@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar;
+package com.yugen.calendar;
 
 import android.app.Activity;
 import android.app.FragmentManager;
@@ -46,7 +46,7 @@ import android.text.TextUtils;
 import android.text.format.Time;
 import android.widget.Toast;
 
-import com.android.calendar.alerts.AlertReceiver;
+import com.yugen.calendar.alerts.AlertReceiver;
 import com.android.timezonepicker.TimeZoneInfo;
 import com.android.timezonepicker.TimeZonePickerDialog;
 import com.android.timezonepicker.TimeZonePickerDialog.OnTimeZoneSetListener;

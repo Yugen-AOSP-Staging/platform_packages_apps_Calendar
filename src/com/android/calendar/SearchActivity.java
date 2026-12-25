@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.android.calendar;
+package com.yugen.calendar;
 
 import static android.provider.CalendarContract.EXTRA_EVENT_BEGIN_TIME;
 import static android.provider.CalendarContract.EXTRA_EVENT_END_TIME;
@@ -41,10 +41,10 @@ import android.view.MenuItem;
 import android.view.MenuItem.OnActionExpandListener;
 import android.widget.SearchView;
 
-import com.android.calendar.CalendarController.EventInfo;
-import com.android.calendar.CalendarController.EventType;
-import com.android.calendar.CalendarController.ViewType;
-import com.android.calendar.agenda.AgendaFragment;
+import com.yugen.calendar.CalendarController.EventInfo;
+import com.yugen.calendar.CalendarController.EventType;
+import com.yugen.calendar.CalendarController.ViewType;
+import com.yugen.calendar.agenda.AgendaFragment;
 
 public class SearchActivity extends Activity implements CalendarController.EventHandler,
         SearchView.OnQueryTextListener, OnActionExpandListener {

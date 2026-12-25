@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar.agenda;
+package com.yugen.calendar.agenda;
 
 
 import android.app.Activity;
@@ -34,15 +34,15 @@ import android.widget.AbsListView.OnScrollListener;
 import android.widget.Adapter;
 import android.widget.HeaderViewListAdapter;
 
-import com.android.calendar.CalendarController;
-import com.android.calendar.CalendarController.EventInfo;
-import com.android.calendar.CalendarController.EventType;
-import com.android.calendar.CalendarController.ViewType;
-import com.android.calendar.EventInfoFragment;
-import com.android.calendar.GeneralPreferences;
-import com.android.calendar.R;
-import com.android.calendar.StickyHeaderListView;
-import com.android.calendar.Utils;
+import com.yugen.calendar.CalendarController;
+import com.yugen.calendar.CalendarController.EventInfo;
+import com.yugen.calendar.CalendarController.EventType;
+import com.yugen.calendar.CalendarController.ViewType;
+import com.yugen.calendar.EventInfoFragment;
+import com.yugen.calendar.GeneralPreferences;
+import com.yugen.calendar.R;
+import com.yugen.calendar.StickyHeaderListView;
+import com.yugen.calendar.Utils;
 
 import java.util.Date;
 

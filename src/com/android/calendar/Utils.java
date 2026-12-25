@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar;
+package com.yugen.calendar;
 
 import static android.provider.CalendarContract.EXTRA_EVENT_BEGIN_TIME;
 
@@ -52,9 +52,9 @@ import android.text.util.Linkify;
 import android.util.Log;
 import android.widget.SearchView;
 
-import com.android.calendar.CalendarController.ViewType;
-import com.android.calendar.CalendarEventModel.ReminderEntry;
-import com.android.calendar.CalendarUtils.TimeZoneUtils;
+import com.yugen.calendar.CalendarController.ViewType;
+import com.yugen.calendar.CalendarEventModel.ReminderEntry;
+import com.yugen.calendar.CalendarUtils.TimeZoneUtils;
 
 import java.util.ArrayList;
 import java.util.Arrays;

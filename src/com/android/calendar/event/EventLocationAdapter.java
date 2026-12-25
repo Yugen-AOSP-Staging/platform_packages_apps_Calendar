@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar.event;
+package com.yugen.calendar.event;
 
 import android.content.ContentResolver;
 import android.content.ContentUris;
@@ -39,7 +39,7 @@ import android.widget.Filterable;
 import android.widget.ImageView;
 import android.widget.TextView;
 
-import com.android.calendar.R;
+import com.yugen.calendar.R;
 
 import java.io.InputStream;
 import java.util.ArrayList;

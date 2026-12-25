@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar.event;
+package com.yugen.calendar.event;
 
 import android.app.Activity;
 import android.app.AlertDialog;
@@ -67,18 +67,18 @@ import android.widget.Spinner;
 import android.widget.TextView;
 import android.widget.TextView.OnEditorActionListener;
 
-import com.android.calendar.CalendarEventModel;
-import com.android.calendar.CalendarEventModel.Attendee;
-import com.android.calendar.CalendarEventModel.ReminderEntry;
-import com.android.calendar.EmailAddressAdapter;
-import com.android.calendar.EventInfoFragment;
-import com.android.calendar.EventRecurrenceFormatter;
-import com.android.calendar.GeneralPreferences;
-import com.android.calendar.R;
-import com.android.calendar.RecipientAdapter;
-import com.android.calendar.Utils;
-import com.android.calendar.event.EditEventHelper.EditDoneRunnable;
-import com.android.calendar.recurrencepicker.RecurrencePickerDialog;
+import com.yugen.calendar.CalendarEventModel;
+import com.yugen.calendar.CalendarEventModel.Attendee;
+import com.yugen.calendar.CalendarEventModel.ReminderEntry;
+import com.yugen.calendar.EmailAddressAdapter;
+import com.yugen.calendar.EventInfoFragment;
+import com.yugen.calendar.EventRecurrenceFormatter;
+import com.yugen.calendar.GeneralPreferences;
+import com.yugen.calendar.R;
+import com.yugen.calendar.RecipientAdapter;
+import com.yugen.calendar.Utils;
+import com.yugen.calendar.event.EditEventHelper.EditDoneRunnable;
+import com.yugen.calendar.recurrencepicker.RecurrencePickerDialog;
 import com.android.calendarcommon2.EventRecurrence;
 import com.android.common.Rfc822InputFilter;
 import com.android.common.Rfc822Validator;

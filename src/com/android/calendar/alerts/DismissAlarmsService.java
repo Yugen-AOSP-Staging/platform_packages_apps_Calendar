@@ -14,7 +14,7 @@
  * limitations under the License
  */
 
-package com.android.calendar.alerts;
+package com.yugen.calendar.alerts;
 
 import android.app.IntentService;
 import android.app.NotificationManager;
@@ -28,8 +28,8 @@ import android.provider.CalendarContract.CalendarAlerts;
 import androidx.core.app.TaskStackBuilder;
 
 import android.util.Log;
-import com.android.calendar.EventInfoActivity;
-import com.android.calendar.alerts.GlobalDismissManager.AlarmId;
+import com.yugen.calendar.EventInfoActivity;
+import com.yugen.calendar.alerts.GlobalDismissManager.AlarmId;
 
 import java.util.LinkedList;
 import java.util.List;

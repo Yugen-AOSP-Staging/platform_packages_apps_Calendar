@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar.widget;
+package com.yugen.calendar.widget;
 
 import static android.provider.CalendarContract.EXTRA_EVENT_ALL_DAY;
 import static android.provider.CalendarContract.EXTRA_EVENT_BEGIN_TIME;
@@ -34,10 +34,10 @@ import android.text.format.Time;
 import android.util.Log;
 import android.widget.RemoteViews;
 
-import com.android.calendar.AllInOneActivity;
-import com.android.calendar.EventInfoActivity;
-import com.android.calendar.R;
-import com.android.calendar.Utils;
+import com.yugen.calendar.AllInOneActivity;
+import com.yugen.calendar.EventInfoActivity;
+import com.yugen.calendar.R;
+import com.yugen.calendar.Utils;
 
 /**
  * Simple widget to show next upcoming calendar event.

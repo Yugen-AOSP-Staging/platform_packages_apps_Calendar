@@ -1,4 +1,4 @@
-package com.android.calendar;
+package com.yugen.calendar;
 
 import android.content.Context;
 

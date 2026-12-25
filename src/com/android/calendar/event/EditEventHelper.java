@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar.event;
+package com.yugen.calendar.event;
 
 import android.content.ContentProviderOperation;
 import android.content.ContentUris;
@@ -36,12 +36,12 @@ import android.text.util.Rfc822Tokenizer;
 import android.util.Log;
 import android.view.View;
 
-import com.android.calendar.AbstractCalendarActivity;
-import com.android.calendar.AsyncQueryService;
-import com.android.calendar.CalendarEventModel;
-import com.android.calendar.CalendarEventModel.Attendee;
-import com.android.calendar.CalendarEventModel.ReminderEntry;
-import com.android.calendar.Utils;
+import com.yugen.calendar.AbstractCalendarActivity;
+import com.yugen.calendar.AsyncQueryService;
+import com.yugen.calendar.CalendarEventModel;
+import com.yugen.calendar.CalendarEventModel.Attendee;
+import com.yugen.calendar.CalendarEventModel.ReminderEntry;
+import com.yugen.calendar.Utils;
 import com.android.calendarcommon2.DateException;
 import com.android.calendarcommon2.EventRecurrence;
 import com.android.calendarcommon2.RecurrenceProcessor;

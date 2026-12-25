@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar;
+package com.yugen.calendar;
 
 import android.animation.Animator;
 import android.animation.AnimatorListenerAdapter;
@@ -77,8 +77,8 @@ import android.widget.PopupWindow;
 import android.widget.TextView;
 import android.widget.ViewSwitcher;
 
-import com.android.calendar.CalendarController.EventType;
-import com.android.calendar.CalendarController.ViewType;
+import com.yugen.calendar.CalendarController.EventType;
+import com.yugen.calendar.CalendarController.ViewType;
 
 import java.util.ArrayList;
 import java.util.Arrays;

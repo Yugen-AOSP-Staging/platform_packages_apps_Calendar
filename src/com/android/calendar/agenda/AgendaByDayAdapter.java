@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar.agenda;
+package com.yugen.calendar.agenda;
 
 import android.content.Context;
 import android.database.Cursor;
@@ -28,9 +28,9 @@ import android.view.ViewGroup;
 import android.widget.BaseAdapter;
 import android.widget.TextView;
 
-import com.android.calendar.R;
-import com.android.calendar.Utils;
-import com.android.calendar.agenda.AgendaWindowAdapter.DayAdapterInfo;
+import com.yugen.calendar.R;
+import com.yugen.calendar.Utils;
+import com.yugen.calendar.agenda.AgendaWindowAdapter.DayAdapterInfo;
 
 import java.util.ArrayList;
 import java.util.Formatter;

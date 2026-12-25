@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar.recurrencepicker;
+package com.yugen.calendar.recurrencepicker;
 
 import android.content.Context;
 import android.util.AttributeSet;

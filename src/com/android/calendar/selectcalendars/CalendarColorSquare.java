@@ -14,15 +14,15 @@
  * limitations under the License.
  */
 
-package com.android.calendar.selectcalendars;
+package com.yugen.calendar.selectcalendars;
 
 import android.content.Context;
 import android.graphics.drawable.Drawable;
 import android.util.AttributeSet;
 import android.widget.QuickContactBadge;
 
-import com.android.calendar.CalendarColorPickerDialog;
-import com.android.calendar.R;
+import com.yugen.calendar.CalendarColorPickerDialog;
+import com.yugen.calendar.R;
 import com.android.colorpicker.ColorStateDrawable;
 
 /**

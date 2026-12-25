@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar;
+package com.yugen.calendar;
 
 import com.android.ex.chips.BaseRecipientAdapter;
 

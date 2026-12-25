@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar.selectcalendars;
+package com.yugen.calendar.selectcalendars;
 
 import android.accounts.Account;
 import android.app.Activity;
@@ -41,10 +41,10 @@ import android.widget.Button;
 import android.widget.ListAdapter;
 import android.widget.TextView;
 
-import com.android.calendar.AsyncQueryService;
-import com.android.calendar.R;
-import com.android.calendar.Utils;
-import com.android.calendar.selectcalendars.SelectCalendarsSyncAdapter.CalendarRow;
+import com.yugen.calendar.AsyncQueryService;
+import com.yugen.calendar.R;
+import com.yugen.calendar.Utils;
+import com.yugen.calendar.selectcalendars.SelectCalendarsSyncAdapter.CalendarRow;
 
 import java.util.HashMap;
 

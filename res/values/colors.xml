@@ -18,6 +18,7 @@
 */
 -->
 <resources>
+    <color name="yugen_red">#FFD14B4B</color>
 
     <color name="pressed">#330066ff</color>
 

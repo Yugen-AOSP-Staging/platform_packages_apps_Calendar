@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-package com.android.calendar;
+package com.yugen.calendar;
 
-import com.android.calendar.AsyncQueryService.Operation;
+import com.yugen.calendar.AsyncQueryService.Operation;
 
 import android.app.IntentService;
 import android.content.ContentProviderOperation;

@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-package com.android.calendar.month;
+package com.yugen.calendar.month;
 
-import com.android.calendar.R;
-import com.android.calendar.Utils;
+import com.yugen.calendar.R;
+import com.yugen.calendar.Utils;
 
 import android.app.Activity;
 import android.app.ListFragment;

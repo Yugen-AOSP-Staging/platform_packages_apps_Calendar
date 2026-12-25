@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar.agenda;
+package com.yugen.calendar.agenda;
 
 import android.app.Activity;
 import android.content.AsyncQueryHandler;
@@ -41,12 +41,12 @@ import android.widget.BaseAdapter;
 import android.widget.GridLayout;
 import android.widget.TextView;
 
-import com.android.calendar.CalendarController;
-import com.android.calendar.CalendarController.EventType;
-import com.android.calendar.CalendarController.ViewType;
-import com.android.calendar.R;
-import com.android.calendar.StickyHeaderListView;
-import com.android.calendar.Utils;
+import com.yugen.calendar.CalendarController;
+import com.yugen.calendar.CalendarController.EventType;
+import com.yugen.calendar.CalendarController.ViewType;
+import com.yugen.calendar.R;
+import com.yugen.calendar.StickyHeaderListView;
+import com.yugen.calendar.Utils;
 
 import java.util.Date;
 import java.util.Formatter;

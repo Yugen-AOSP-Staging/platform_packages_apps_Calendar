@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-package com.android.calendar.alerts;
+package com.yugen.calendar.alerts;
 
-import com.android.calendar.R;
-import com.android.calendar.Utils;
+import com.yugen.calendar.R;
+import com.yugen.calendar.Utils;
 
 import android.content.Context;
 import android.content.res.Resources;

@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-package com.android.calendar;
+package com.yugen.calendar;
 
-import com.android.calendar.CalendarController.ViewType;
+import com.yugen.calendar.CalendarController.ViewType;
 
 import android.content.Context;
 import android.os.Handler;

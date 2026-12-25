@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-package com.android.calendar.month;
+package com.yugen.calendar.month;
 
 // TODO Remove calendar imports when the required methods have been
 // refactored into the public api
-import com.android.calendar.CalendarController;
-import com.android.calendar.Utils;
+import com.yugen.calendar.CalendarController;
+import com.yugen.calendar.Utils;
 
 import android.content.Context;
 import android.text.format.Time;

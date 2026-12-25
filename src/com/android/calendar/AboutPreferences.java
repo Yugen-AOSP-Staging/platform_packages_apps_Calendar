@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar;
+package com.yugen.calendar;
 
 import android.app.Activity;
 import android.content.pm.PackageInfo;
@@ -22,7 +22,7 @@ import android.content.pm.PackageManager.NameNotFoundException;
 import android.os.Bundle;
 import android.preference.PreferenceFragment;
 
-import com.android.calendar.R;
+import com.yugen.calendar.R;
 
 public class AboutPreferences extends PreferenceFragment {
     private static final String BUILD_VERSION = "build_version";

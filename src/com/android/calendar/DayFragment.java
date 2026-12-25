@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-package com.android.calendar;
+package com.yugen.calendar;
 
-import com.android.calendar.CalendarController.EventInfo;
-import com.android.calendar.CalendarController.EventType;
+import com.yugen.calendar.CalendarController.EventInfo;
+import com.yugen.calendar.CalendarController.EventType;
 
 import android.app.Fragment;
 import android.content.Context;

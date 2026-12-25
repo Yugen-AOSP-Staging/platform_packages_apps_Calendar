@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar.month;
+package com.yugen.calendar.month;
 
 import android.content.Context;
 import android.content.res.Configuration;
@@ -30,12 +30,12 @@ import android.view.ViewConfiguration;
 import android.view.ViewGroup;
 import android.widget.AbsListView.LayoutParams;
 
-import com.android.calendar.CalendarController;
-import com.android.calendar.CalendarController.EventType;
-import com.android.calendar.CalendarController.ViewType;
-import com.android.calendar.Event;
-import com.android.calendar.R;
-import com.android.calendar.Utils;
+import com.yugen.calendar.CalendarController;
+import com.yugen.calendar.CalendarController.EventType;
+import com.yugen.calendar.CalendarController.ViewType;
+import com.yugen.calendar.Event;
+import com.yugen.calendar.R;
+import com.yugen.calendar.Utils;
 
 import java.util.ArrayList;
 import java.util.HashMap;

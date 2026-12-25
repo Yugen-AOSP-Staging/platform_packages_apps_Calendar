@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar.agenda;
+package com.yugen.calendar.agenda;
 
 import android.content.Context;
 import android.content.res.Resources;
@@ -30,9 +30,9 @@ import android.widget.LinearLayout;
 import android.widget.ResourceCursorAdapter;
 import android.widget.TextView;
 
-import com.android.calendar.ColorChipView;
-import com.android.calendar.R;
-import com.android.calendar.Utils;
+import com.yugen.calendar.ColorChipView;
+import com.yugen.calendar.R;
+import com.yugen.calendar.Utils;
 
 import java.util.Formatter;
 import java.util.Locale;

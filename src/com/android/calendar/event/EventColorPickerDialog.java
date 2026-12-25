@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-package com.android.calendar.event;
+package com.yugen.calendar.event;
 
 import android.app.Dialog;
 import android.content.DialogInterface;
 import android.os.Bundle;
 
-import com.android.calendar.R;
+import com.yugen.calendar.R;
 import com.android.colorpicker.ColorPickerDialog;
 
 /**

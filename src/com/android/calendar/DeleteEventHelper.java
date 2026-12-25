@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-package com.android.calendar;
+package com.yugen.calendar;
 
-import com.android.calendar.event.EditEventHelper;
+import com.yugen.calendar.event.EditEventHelper;
 import com.android.calendarcommon2.EventRecurrence;
 
 import android.app.Activity;

@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-package com.android.calendar.alerts;
+package com.yugen.calendar.alerts;
 
-import com.android.calendar.alerts.AlertService.NotificationWrapper;
+import com.yugen.calendar.alerts.AlertService.NotificationWrapper;
 
 public abstract class NotificationMgr {
     public abstract void notify(int id, NotificationWrapper notification);

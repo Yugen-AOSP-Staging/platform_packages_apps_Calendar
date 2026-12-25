@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-package com.android.calendar.selectcalendars;
+package com.yugen.calendar.selectcalendars;
 
 import android.content.Context;
 import android.database.Cursor;
 import android.provider.CalendarContract.Colors;
 
-import com.android.calendar.AsyncQueryService;
+import com.yugen.calendar.AsyncQueryService;
 
 import java.util.HashSet;
 

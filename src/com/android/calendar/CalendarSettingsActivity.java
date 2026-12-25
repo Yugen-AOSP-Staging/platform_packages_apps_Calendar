@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar;
+package com.yugen.calendar;
 
 import android.accounts.Account;
 import android.accounts.AccountManager;
@@ -52,7 +52,7 @@ public class CalendarSettingsActivity extends PreferenceActivity {
                     Header accountHeader = new Header();
                     accountHeader.title = acct.name;
                     accountHeader.fragment =
-                            "com.android.calendar.selectcalendars.SelectCalendarsSyncFragment";
+                            "com.yugen.calendar.selectcalendars.SelectCalendarsSyncFragment";
                     Bundle args = new Bundle();
                     args.putString(Calendars.ACCOUNT_NAME, acct.name);
                     args.putString(Calendars.ACCOUNT_TYPE, acct.type);
@@ -65,7 +65,7 @@ public class CalendarSettingsActivity extends PreferenceActivity {
         if (Utils.getTardis() + DateUtils.MINUTE_IN_MILLIS > System.currentTimeMillis()) {
             Header tardisHeader = new Header();
             tardisHeader.title = getString(R.string.preferences_experimental_category);
-            tardisHeader.fragment = "com.android.calendar.OtherPreferences";
+            tardisHeader.fragment = "com.yugen.calendar.OtherPreferences";
             target.add(tardisHeader);
         }
     }

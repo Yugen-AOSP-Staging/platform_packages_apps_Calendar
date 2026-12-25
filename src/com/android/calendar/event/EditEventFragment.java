@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.calendar.event;
+package com.yugen.calendar.event;
 
 import android.app.Activity;
 import android.app.AlertDialog;
@@ -52,17 +52,17 @@ import android.view.inputmethod.InputMethodManager;
 import android.widget.LinearLayout;
 import android.widget.Toast;
 
-import com.android.calendar.AsyncQueryService;
-import com.android.calendar.CalendarController;
-import com.android.calendar.CalendarController.EventHandler;
-import com.android.calendar.CalendarController.EventInfo;
-import com.android.calendar.CalendarController.EventType;
-import com.android.calendar.CalendarEventModel;
-import com.android.calendar.CalendarEventModel.Attendee;
-import com.android.calendar.CalendarEventModel.ReminderEntry;
-import com.android.calendar.DeleteEventHelper;
-import com.android.calendar.R;
-import com.android.calendar.Utils;
+import com.yugen.calendar.AsyncQueryService;
+import com.yugen.calendar.CalendarController;
+import com.yugen.calendar.CalendarController.EventHandler;
+import com.yugen.calendar.CalendarController.EventInfo;
+import com.yugen.calendar.CalendarController.EventType;
+import com.yugen.calendar.CalendarEventModel;
+import com.yugen.calendar.CalendarEventModel.Attendee;
+import com.yugen.calendar.CalendarEventModel.ReminderEntry;
+import com.yugen.calendar.DeleteEventHelper;
+import com.yugen.calendar.R;
+import com.yugen.calendar.Utils;
 import com.android.colorpicker.ColorPickerSwatch.OnColorSelectedListener;
 import com.android.colorpicker.HsvColorComparator;
 
